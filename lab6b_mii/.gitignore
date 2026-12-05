@@ -7,9 +7,6 @@ build/
 dist/
 *.egg-info/
 
-# Графики
-*.png
-
 # Виртуальные окружения
 venv/
 env/
