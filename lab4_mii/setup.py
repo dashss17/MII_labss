@@ -1,0 +1,17 @@
+from setuptools import setup, find_packages
+
+setup(
+    name='mlp-perceptron',
+    version='0.1.0',
+    description='Лабораторная работа №4: Двухслойный перцептрон',
+    author='Семенова Дарья Владимировна',
+    packages=find_packages(),
+    install_requires=[
+        'numpy>=1.20',
+        'pandas>=1.3',
+    ],
+    extras_require={
+        'test': ['pytest>=7.0'],
+    },
+    python_requires='>=3.8',
+)

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+
+# pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Результаты работы
+*.png
+results/

@@ -1,0 +1,26 @@
+### 6. `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+
+# pytest
+.pytest_cache/
+
+# ОС
+.DS_Store
+Thumbs.db
